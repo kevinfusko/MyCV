@@ -1,103 +1,168 @@
-import Image from "next/image";
+import { Mail, MapPin, Phone } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="container mx-auto px-4 py-16">
+      {/* Hero Section */}
+      <section id="about" className="pb-16">
+        <div className="max-w-3xl">
+          <h1 className="text-4xl font-bold mb-4">Kevin Fuschetto</h1>
+          <p className="text-xl text-muted-foreground mb-6">Software Developer & IT Professional</p>
+          <div className="flex flex-col gap-2 text-muted-foreground">
+            <p className="flex items-center gap-2">
+              <MapPin className="h-4 w-4" />
+              Rochedale, 4123 QLD
+            </p>
+            <p className="flex items-center gap-2">
+              <Phone className="h-4 w-4" />
+              0435204929
+            </p>
+            <p className="flex items-center gap-2">
+              <Mail className="h-4 w-4" />
+              k.fuschetto1999@gmail.com
+            </p>
+          </div>
+          <p className="mt-6 text-lg leading-relaxed">
+            Passionate about technology with over three years of hands-on experience as a .NET software developer and a proven background as an IT technician. 
+            Currently pursuing a Bachelor of Information Technology at APIC. Outside the tech realm, I find joy in sports and express my creativity through photography.
+          </p>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </section>
+
+      {/* Experience Section */}
+      <section id="experience" className="py-16">
+        <h2 className="text-2xl font-bold mb-8">Experience</h2>
+        <div className="space-y-12">
+          <div className="space-y-4">
+            <div className="flex justify-between items-start">
+              <div>
+                <h3 className="text-lg font-semibold">Casu — Landscaping</h3>
+                <p className="text-muted-foreground">Labour work, Building and maintaining gardens. Supervisor role.</p>
+              </div>
+              <p className="text-sm text-muted-foreground">JANUARY 2024 – PRESENT</p>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <div className="flex justify-between items-start">
+              <div>
+                <h3 className="text-lg font-semibold">Azstar Technologies, Brisbane — IT Field Technician</h3>
+                <p className="text-muted-foreground">Provided tech support for IT managed services, particularly for supermarket chains and stores.</p>
+                <ul className="list-disc list-inside mt-2 text-muted-foreground">
+                  <li>Health care integrations</li>
+                  <li>Point Of Sales integrations</li>
+                  <li>EFTPOS and Point of Sales support</li>
+                </ul>
+              </div>
+              <p className="text-sm text-muted-foreground">OCTOBER 2022 – JULY 2024</p>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <div className="flex justify-between items-start">
+              <div>
+                <h3 className="text-lg font-semibold">NEM S.r.l, Reggio Emilia (Italy) — IT Manager</h3>
+                <p className="text-muted-foreground">Network and IT infrastructure management for Helios Technologies Group.</p>
+                <p className="mt-2">Led the development of custom web applications using .NET Framework, MVC, C#, SQL Server, and modern web technologies.</p>
+              </div>
+              <p className="text-sm text-muted-foreground">MARCH 2021 - MAY 2022</p>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <div className="flex justify-between items-start">
+              <div>
+                <h3 className="text-lg font-semibold">Advantis S.r.l, Reggio Emilia (Italy) — .NET Software Developer</h3>
+                <p className="text-muted-foreground">Developed custom web applications for health provider and human resource projects.</p>
+                <ul className="list-disc list-inside mt-2 text-muted-foreground">
+                  <li>Data analysis and database design</li>
+                  <li>Back-end and front-end development</li>
+                  <li>APIs development</li>
+                  <li>Helpdesk support and user training</li>
+                </ul>
+              </div>
+              <p className="text-sm text-muted-foreground">SEPTEMBER 2018 - MARCH 2021</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Education Section */}
+      <section id="education" className="py-16">
+        <h2 className="text-2xl font-bold mb-8">Education</h2>
+        <div className="space-y-8">
+          <div className="space-y-2">
+            <h3 className="text-lg font-semibold">Bachelor of Information Technology</h3>
+            <p className="text-muted-foreground">APIC, Brisbane</p>
+            <p className="text-sm text-muted-foreground">FEBRUARY 2025 - PRESENT</p>
+          </div>
+
+          <div className="space-y-2">
+            <h3 className="text-lg font-semibold">Diploma of Information Technology</h3>
+            <p className="text-muted-foreground">ECA College, Brisbane</p>
+            <p className="text-sm text-muted-foreground">AUGUST 2023 – FEBRUARY 2025</p>
+          </div>
+
+          <div className="space-y-2">
+            <h3 className="text-lg font-semibold">High School Diploma Information Technology — 84/100</h3>
+            <p className="text-muted-foreground">Main subjects: Software Development, Network Infrastructures</p>
+            <p className="text-sm text-muted-foreground">SEPTEMBER 2013 - JULY 2018</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Skills Section */}
+      <section id="skills" className="py-16">
+        <h2 className="text-2xl font-bold mb-8">Technical Skills</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <h3 className="text-lg font-semibold mb-4">Programming Languages</h3>
+            <ul className="list-disc list-inside text-muted-foreground">
+              <li>C#</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>jQuery</li>
+              <li>SQL</li>
+              <li>Visual Basic</li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-lg font-semibold mb-4">Technologies & Tools</h3>
+            <ul className="list-disc list-inside text-muted-foreground">
+              <li>.NET Framework</li>
+              <li>MVC</li>
+              <li>ASP.NET</li>
+              <li>Active Directory</li>
+              <li>Windows Server</li>
+              <li>SQL Server</li>
+              <li>Point of Sales Systems</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Interests & Languages Section */}
+      <section className="py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <h2 className="text-2xl font-bold mb-4">Interests</h2>
+            <ul className="list-disc list-inside text-muted-foreground">
+              <li>Photography</li>
+              <li>Sports</li>
+              <li>Volunteering</li>
+              <li>Travel</li>
+            </ul>
+          </div>
+          <div>
+            <h2 className="text-2xl font-bold mb-4">Languages</h2>
+            <ul className="list-disc list-inside text-muted-foreground">
+              <li>Italian</li>
+              <li>English</li>
+            </ul>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
